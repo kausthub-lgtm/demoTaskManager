@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+
+# Bob CLI configuration
+.bob/
+.bobshell/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Local environment variables
+.env
+.env.local
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
